@@ -11,6 +11,8 @@ Repository pubblico per gli asset statici usati nelle email di Manager Indipende
 
 Entrambi i file sono PNG RGBA con sfondo trasparente.
 
+`brand2/` contiene gli asset del rebranding v2 (dicembre 2026): logo su fondo pieno, icone social, fascia ad archi e foto delle sequenze. Le email li caricano da jsDelivr bloccati sullo SHA del commit.
+
 ## Utilizzo
 
 Per un'email è preferibile usare un URL assoluto e specificare sempre dimensioni e testo alternativo:
